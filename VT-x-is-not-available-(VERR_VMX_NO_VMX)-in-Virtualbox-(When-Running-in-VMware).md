@@ -8,9 +8,8 @@ When running the packer command to create a virtualbox image, you receive the fo
 
 <br/>
 
-# Test
+# Test(s)
 * Verify Hyper-V is not running: `sc queryex type= service state= all | find /i "Hyper" | findstr RUNNING`
-* 
 
 <br/>
 
