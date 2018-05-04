@@ -1,1 +1,7 @@
-Welcome to the cdmusgrove.github.io wiki!
+# Quick Helpful Scripts
+* [Combine Multiple Zip Files on Windows with Command Line](https://github.com/cdmusgrove/cdmusgrove.github.io/wiki/Combine-Multiple-Zip-Files-on-Windows-with-Command-Line)
+
+<br/>
+
+# Random Issues/Resolutions
+* [Unable to clone github repository because of self signed certificate](https://github.com/cdmusgrove/cdmusgrove.github.io/wiki/Unable-to-clone-github-repository-because-of-self-signed-certificate)
