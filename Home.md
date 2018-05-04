@@ -5,4 +5,4 @@
 
 # Random Issues/Resolutions
 * [Unable to clone github repository because of self signed certificate](https://github.com/cdmusgrove/cdmusgrove.github.io/wiki/Unable-to-clone-github-repository-because-of-self-signed-certificate)
-* [VT x is not available (VERR_VMX_NO_VMX) in Virtualbox](https://github.com/cdmusgrove/cdmusgrove.github.io/wiki/VT-x-is-not-available-(VERR_VMX_NO_VMX)-in-Virtualbox)
+* [VT-x is not available (VERR_VMX_NO_VMX) in Virtualbox](https://github.com/cdmusgrove/cdmusgrove.github.io/wiki/VT-x-is-not-available-(VERR_VMX_NO_VMX)-in-Virtualbox)
