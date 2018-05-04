@@ -12,3 +12,7 @@ Then setup vagrant proxy:
 2. `set VAGRANT_HTTP_PROXY="%http_proxy%"`
 3. `set VAGRANT_NO_PROXY="127.0.0.1"`
 4. `vagrant plugin install <plugin name>`
+
+Sources:
+* https://stackoverflow.com/questions/19872591/how-to-use-vagrant-in-a-proxy-environment#comment62866211_21306809
+* https://superuser.com/questions/1122599/installing-vagrant-plugin-on-the-corporate-network
