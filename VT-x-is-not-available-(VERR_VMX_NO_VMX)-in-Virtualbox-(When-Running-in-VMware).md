@@ -3,7 +3,7 @@ When running the packer command to create a virtualbox image, you receive the fo
 <br/>
 
 # Cause
-
+Virtualized HV is disabled for the outer guest which will prevent any guest hypervisor that requires hardware-assisted virtualization to run.
 
 <br/>
 
