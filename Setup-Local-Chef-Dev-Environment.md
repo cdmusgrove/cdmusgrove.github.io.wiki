@@ -49,3 +49,4 @@
  * If packer and vagrant PATHS are not correct in windows, use full path to exe i.e. c:\packer\packer.exe
  * [SSL Self Signed Certificate Issue](https://github.nfcu.net/a0475/PersonalTracking/wiki/Unable-to-clone-github-repository-because-of-self-signed-certificate)
  * Steps Source:  [Set up your workstation](https://learn.chef.io/modules/local-development/windows/virtualbox/get-set-up#/)
+ * If packer fails to download the Windows Server 2012 image, the URL is [http://care.dlservice.microsoft.com/dl/download/6/2/A/62A76ABB-9990-4EFC-A4FE-C7D698DAEB96/9600.17050.WINBLUE_REFRESH.140317-1640_X64FRE_SERVER_EVAL_EN-US-IR3_SSS_X64FREE_EN-US_DV9.ISO](http://care.dlservice.microsoft.com/dl/download/6/2/A/62A76ABB-9990-4EFC-A4FE-C7D698DAEB96/9600.17050.WINBLUE_REFRESH.140317-1640_X64FRE_SERVER_EVAL_EN-US-IR3_SSS_X64FREE_EN-US_DV9.ISO)
