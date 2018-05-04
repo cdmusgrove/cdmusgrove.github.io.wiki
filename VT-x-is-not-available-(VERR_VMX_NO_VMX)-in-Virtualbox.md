@@ -3,10 +3,13 @@ When running the packer command to create a virtualbox image, you receive the fo
 <br/>
 
 # Cause
-The Virtualization option is not enabled for the CPU in the local machine's BIOS and this is required since Hipchat Server guest OS (Ubuntu) is 64-bit.
+
+
+<br/>
+
+# Test
+* Verify Hyper-V is not running: `sc queryex type= service state= all | find /i "Hyper" | findstr RUNNING`
 
 <br/>
 
 # Workaround
-Enable the Virtualization option in the local machine BIOS and restart the computer.
-If the BIOS does not have a Virtualization option or it is already enabled, please see this virtualbox forum post for additional workarounds.
