@@ -1,4 +1,4 @@
-When running packer command to create a virtualbox image, you receive the following error: VT-x is not available (VERR_VMX_NO_VMX)
+When running the packer command to create a virtualbox image, you receive the following error: VT-x is not available (VERR_VMX_NO_VMX)
 
 <br/>
 
