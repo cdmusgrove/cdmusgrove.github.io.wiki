@@ -13,4 +13,5 @@ When running the packer command to create a virtualbox image, you receive the fo
 <br/>
 
 # Workaround
-If Hyper-V is enabled, disable using this command: `dism.exe /Online /Disable-Feature:Microsoft-Hyper-V`
+* If Hyper-V is enabled, disable using this command: `dism.exe /Online /Disable-Feature:Microsoft-Hyper-V`
+* Read [Running Nested VMs](https://communities.vmware.com/docs/DOC-8970)
