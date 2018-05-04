@@ -1,4 +1,4 @@
-# Quick Helpful Scripts
+# Quick Scripts
 * [Combine Multiple Zip Files on Windows with Command Line](https://github.com/cdmusgrove/cdmusgrove.github.io/wiki/Combine-Multiple-Zip-Files-on-Windows-with-Command-Line)
 
 <br/>
