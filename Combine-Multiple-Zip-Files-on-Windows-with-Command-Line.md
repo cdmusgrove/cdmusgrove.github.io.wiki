@@ -1,0 +1,1 @@
+`copy /B input.z* output.zip`
