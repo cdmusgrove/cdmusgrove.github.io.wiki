@@ -2,9 +2,9 @@ If installing a vagrant plugin fails because of a failed connection from host fa
 
 First, you will need to fix the "SSL verification error for certificate in certificate chain" error that will occur next:
 
-1.  Add your proxy/firewall's certificate to the list of trusted certificates for the embedded Ruby that Vagrant uses.
-  *  Edit `C:\Hashicorp\Vagrant\embedded\cacert.pem`
-  *  Append your certificate in pem format
+Add your proxy/firewall's certificate to the list of trusted certificates for the embedded Ruby that Vagrant uses.
+  1.  Edit `C:\Hashicorp\Vagrant\embedded\cacert.pem`
+  2.  Append your certificate in pem format
 
 Then setup vagrant proxy:
 
